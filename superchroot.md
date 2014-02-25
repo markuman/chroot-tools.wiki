@@ -8,7 +8,7 @@ as your host system.
         superchroot <folder>
         superchroot [chroot-option] <folder>
 
-        [chroot options]: systemd (root), chroot (root), fakechroot, proot, exit (umount directories from chroot methode)
+        [chroot options]: systemd (root), arch (root) chroot (root), exit (root) fakechroot, proot
 
 
         EXAMPLES - force method
