@@ -9,6 +9,6 @@ You can start GUI applications from you Linux chroot.
  
         :~# export DISPLAY=:0.0
 
-Just start your application in the chroot e.g. `octave --force-gui`
+Just start your application in the chroot e.g. `octave --force-gui` or `luakit`
 
     
