@@ -1,4 +1,3 @@
-
 ## Share running X-Server
 You can start GUI applications from you Linux chroot.
 
@@ -27,5 +26,5 @@ Just start your application in the chroot e.g. `octave --force-gui` or `luakit`
 
 4. Start a desktop environment in your chroot
 
-         :~$ start lxde
+         :~$ startlxde
 
