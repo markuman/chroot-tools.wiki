@@ -39,3 +39,14 @@ The fact that the containers are tared as root user, you might be get some extra
 		dnf download --destdir=/tmp fedora-release
 		???
 
+# centos
+
+
+
+		mkdir -p /chroot/devel/var/lib/rpm
+		rpm --root /chroot/devel --initdb
+		yumdownloader --destdir=/tmp centos-release
+		rpm --root /chroot/devel -ivh /tmp/centos-release*rpm
+		yum --installroot=/chroot/devel install bash yum
+		yum --installroot=/chroot/devel groupinstall "minimal install"
+
