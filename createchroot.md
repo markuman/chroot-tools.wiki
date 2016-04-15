@@ -20,3 +20,14 @@ This work without root privileges only on Debian-based systems.
     BUG_REPORT_URL="http://bugs.debian.org/"
     :~$ ./createchroot folder/chroot/
     This will install a Debian Wheezy chroot without beeing root _(fakechroot is needed!)_
+
+
+# notes
+
+trusty
+    
+    debootstrap --variant=minbase trusty trusty http://archive.ubuntu.com/ubuntu
+
+sid 
+
+    debootstrap sid sid/ http://cdn.debian.net/debian/
