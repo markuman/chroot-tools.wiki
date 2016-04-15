@@ -23,6 +23,8 @@ The fact that the containers are tared as root user, you might be get some extra
 * For Debian/Ubuntu: simply `debootstrap <release> <folder> <mirror>` is used
 * For Fedora
 
+### old with yum
+
 		mkdir -p /chroot/devel/var/lib/rpm
 		rpm --root /chroot/devel --initdb
 		yumdownloader --destdir=/tmp fedora-release
@@ -30,4 +32,10 @@ The fact that the containers are tared as root user, you might be get some extra
 		yum --installroot=/chroot/devel install bash yum
 		yum --installroot=/chroot/devel groupinstall "minimal install"
 
+### new with dnf
+
+		mkdir -p /chroot/devel/var/lib/rpm
+		rpm --root /chroot/devel --initdb
+		dnf download --destdir=/tmp fedora-release
+		???
 
