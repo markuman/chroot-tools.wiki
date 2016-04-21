@@ -45,6 +45,7 @@ The fact that the containers are tared as root user, you might be get some extra
 
 		mkdir -p /chroot/devel/var/lib/rpm
 		rpm --root /chroot/devel --initdb
+                yum install yum-utils
 		yumdownloader --destdir=/tmp centos-release
 		rpm --root /chroot/devel -ivh /tmp/centos-release*rpm
 		yum --installroot=/chroot/devel install bash yum
